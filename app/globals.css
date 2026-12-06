@@ -1,3 +1,8 @@
+/* Size-adjusted fallbacks next/font/google generated, copied verbatim now that the fonts are
+   self-hosted with next/font/local (vercel/next.js#99114). */
+@font-face { font-family: "Inter Fallback"; src: local("Arial"); ascent-override: 90.49%; descent-override: 22.56%; line-gap-override: 0.00%; size-adjust: 107.06%; }
+@font-face { font-family: "Poppins Fallback"; src: local("Arial"); ascent-override: 93.62%; descent-override: 31.21%; line-gap-override: 8.92%; size-adjust: 112.16%; }
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
